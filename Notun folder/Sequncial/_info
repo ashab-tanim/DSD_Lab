@@ -1,0 +1,103 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dE:/DSD_test
+vjkff
+!s110 1796919239
+!i10b 1
+!s100 K>W[Fb[>h[cffR8<6MR;n1
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IS7]f[J@XX=n?QZcQ3_B[m1
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dE:/DSD_test/Notun folder
+w1796917685
+Z3 8E:/DSD_test/Notun folder/jkff.v
+Z4 FE:/DSD_test/Notun folder/jkff.v
+!i122 2
+L0 2 24
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1796919239.000000
+Z6 !s107 E:/DSD_test/Notun folder/jkff.v|
+Z7 !s90 -reportprogress|300|-work|Sequncial|-stats=none|E:/DSD_test/Notun folder/jkff.v|
+!i113 1
+Z8 o-work Sequncial
+Z9 tCvgOpt 0
+vmod10counter
+Z10 !s110 1796923517
+!i10b 1
+!s100 62QoPTbP;]ARKc62^]zSR3
+R0
+IlG^YIEji]MdGd[MoU<HjB0
+R1
+R2
+w1796923176
+8E:/DSD_test/Notun folder/mod10counter.v
+FE:/DSD_test/Notun folder/mod10counter.v
+!i122 33
+L0 1 15
+R5
+r1
+!s85 0
+31
+Z11 !s108 1796923517.000000
+!s107 E:/DSD_test/Notun folder/mod10counter.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/DSD_test/Notun folder/mod10counter.v|
+!i113 1
+Z12 o-work work
+R9
+vtff
+R10
+!i10b 1
+!s100 1aaVTgj2e7Gf^hg:OMYOj1
+R0
+I>6^dAIE3dWeznaU_hUbl53
+R1
+R2
+w1796919528
+R3
+R4
+!i122 32
+L0 2 18
+R5
+r1
+!s85 0
+31
+R11
+R6
+R7
+!i113 1
+R8
+R9
+vtst
+R10
+!i10b 1
+!s100 5I:Bl=f3EfLJ[k446daFF3
+R0
+IhoBlX5JgY;3mGNgPc]AXS0
+R1
+R2
+w1796923510
+8E:\DSD_test\Notun folder\tst.v
+FE:\DSD_test\Notun folder\tst.v
+!i122 34
+L0 1 13
+R5
+r1
+!s85 0
+31
+R11
+!s107 E:\DSD_test\Notun folder\tst.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:\DSD_test\Notun folder\tst.v|
+!i113 1
+R12
+R9

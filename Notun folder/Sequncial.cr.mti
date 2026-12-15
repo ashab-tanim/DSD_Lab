@@ -1,0 +1,22 @@
+{E:/DSD_test/Notun folder/tst.v} {1 {vlog -work work -stats=none {E:\DSD_test\Notun folder\tst.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tst
+
+Top level modules:
+	tst
+
+} {} {}} {E:/DSD_test/Notun folder/jkff.v} {1 {vlog -work Sequncial -stats=none {E:/DSD_test/Notun folder/jkff.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tff
+
+Top level modules:
+	tff
+
+} {} {}} {E:/DSD_test/Notun folder/mod10counter.v} {1 {vlog -work work -stats=none {E:/DSD_test/Notun folder/mod10counter.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module mod10counter
+
+Top level modules:
+	mod10counter
+
+} {} {}}
